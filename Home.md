@@ -32,7 +32,7 @@ Calificación compañeros y calculo de F1 para cada algoritmo realizado
 
 
 
-<Datos>
+
 
 Los datos utilizados están respectivamente en la carpeta Datos, la cual para llegar a ella se tiene: Proyecto_BI_Etapa_1_20232> proyecto_1_Bi_2023-2>Datos
 
