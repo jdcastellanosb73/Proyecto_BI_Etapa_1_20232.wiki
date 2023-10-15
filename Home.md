@@ -64,4 +64,16 @@ De igual manera El archivo definitivo se pensaba utilizar pipelines para revisar
 ![saludos](https://github.com/jdcastellanosb73/Proyecto_BI_Etapa_1_20232/assets/53950946/48d57b29-72ba-4166-a863-8a8006512b69)
 
 
+En cuanto a los demas entegables:
+ Entendimiento del negocio y enfoque analítico
+ Entendimiento y preparación de los datos.
+ Modelado y evaluación.
+ Resultados
+ Mapa de actores relacionado con un producto de datos creado con el modelo 
+ analítico construido
+ Trabajo en equipo 
+Se encuentran el el documento Proyecto1, el cual esta ubicado en: 
 
+Proyecto_BI_Etapa_1_20232> proyecto_1_Bi_2023-2>Etapa_1
+
+Este se encuentra en formato Word como Proyecto 1 documento y en formato pdf ya finalizado como Proyecto 1
