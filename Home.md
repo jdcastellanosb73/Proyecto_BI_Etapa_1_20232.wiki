@@ -60,7 +60,8 @@ Arboles de decision
 
 En cuanto al archivo de Modelado_analitica_texto fue el que se utilizo principalmente por el grupo para la limpieza y entendimiento de datos antes de iniciar a realizar el trabajo de los modelos de manera individual.
 
-De igual manera El archivo definitivo se pensaba utilizar pipelines para revisar varios modelos y verificar el mejor F1, sin embargo como todos realizamos el F1 para cada uno de los modelos, se prefirió optar por sacarlos y compararlos en un excel, sin embargo acá se muestra los modelos que se pensaban hacer del pipeline.
+De igual manera El archivo definitivo se pensaba utilizar pipelines para revisar varios modelos y verificar el mejor F1, sin embargo como todos realizamos el F1 para cada uno de los modelos, se prefirió optar por sacarlos y compararlos en un excel, sin embargo en el notebook se puede envidenciar el proceso y los diferentes modelos que se pensaban usar.
+![saludos](https://github.com/jdcastellanosb73/Proyecto_BI_Etapa_1_20232/assets/53950946/48d57b29-72ba-4166-a863-8a8006512b69)
 
 
-![pipelines](https://imgur.com/a/34R0LGr)
+
