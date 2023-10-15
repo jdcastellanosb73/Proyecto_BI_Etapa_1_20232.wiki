@@ -9,10 +9,13 @@ Calificación compañeros y calculo de F1 para cada algoritmo realizado
 | Nicolas Londoño    | 5    | 5 | 5 |
 
 
-| Aclaración    || -----------   | En estas casillas cuando dice Nota tales es la nota que le da tales a el mismo  y a los demas integrantes,  funciona igual para cada casilla|
+|  Aclaración |
+| ------------- |
+| En estas casillas cuando dice Nota tales es la nota que le da tales a el mismo  y a los demás integrantes,  funciona igual para cada casilla | 
 
-| Observaciones  || -----------   |El grupo trabajo muy bien y siempre estuvieron dispuestos a todo y a ayudarse mutuamente con el fin de sacar las mejores metricas. |
-
+| Observaciones  |
+| ------------- |
+| El grupo trabajo muy bien y siempre estuvieron dispuestos a todo y a ayudarse mutuamente con el fin de sacar las mejores métricas. | 
 
 | Algoritmo  | F1 avg |
 | ------------- | ------------- |
@@ -25,5 +28,5 @@ Calificación compañeros y calculo de F1 para cada algoritmo realizado
 
 | Observaciones  |
 | ------------- |
-| Los dos mejores  algoritmos con F1 son la regresion logistica, SVM y arboles sin embargo al momento de precision SVM y arboles quedaron con mejor precision | 
+| Los dos mejores  algoritmos con F1 son la regresión logística, SVM y arboles sin embargo al momento de precision SVM y arboles quedaron con mejor precision | 
 
