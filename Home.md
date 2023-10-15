@@ -30,3 +30,37 @@ Calificación compañeros y calculo de F1 para cada algoritmo realizado
 | ------------- |
 | Los dos mejores  algoritmos con F1 son la regresión logística, SVM y arboles sin embargo al momento de precision SVM y arboles quedaron con mejor precision | 
 
+
+
+<Datos>
+
+Los datos utilizados están respectivamente en la carpeta Datos, la cual para llegar a ella se tiene: Proyecto_BI_Etapa_1_20232> proyecto_1_Bi_2023-2>Datos
+
+Dentro de esta carpeta se encuentra: 
+un archivo xlsx llamado Calificacion entre compañeros y F1 en la cual cada uno califico a sus compañeros en la ultima reunion y se sacaron los F1 de cada modelo.
+
+Cat_345 en formato CVS ya que al momento de hacer la lectura fue lo primero que se le ocurrio al grupo para trabajar los datos de manera facil
+Cat_345 en formato xlsx el cual es el que se uso para todos los modelos
+SinEtiquietatest_Cat_345 en formato CVS ya que al momento de hacer la lectura fue lo primero que se le ocurrió al grupo para trabajar los datos de manera fácil
+SinEtiquietatest_Cat_345 en formato xlsx el cual se puede realizar leer de manera efectiva, simplemente cambiando la ruta del pandas.
+
+Etapa_1 proyecto Bi:
+
+En cuanto al trabajo realizado se encuentra en la carpeta Etapa_1, la cual para llegar a ella debe seguir la ruta de: Proyecto_BI_Etapa_1_20232> proyecto_1_Bi_2023-2>Etapa_1
+
+
+Dentro de esta carpeta se encuentran los siguientes modelos ejecutados:
+
+SVM
+Regresion_logistica
+Pipelines
+Naive_Bayes
+KNN
+Arboles de decision
+
+En cuanto al archivo de Modelado_analitica_texto fue el que se utilizo principalmente por el grupo para la limpieza y entendimiento de datos antes de iniciar a realizar el trabajo de los modelos de manera individual.
+
+De igual manera El archivo definitivo se pensaba utilizar pipelines para revisar varios modelos y verificar el mejor F1, sin embargo como todos realizamos el F1 para cada uno de los modelos, se prefirió optar por sacarlos y compararlos en un excel, sin embargo acá se muestra los modelos que se pensaban hacer del pipeline.
+
+
+![pipelines](https://imgur.com/a/34R0LGr)
